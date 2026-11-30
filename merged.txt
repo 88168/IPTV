@@ -1,8 +1,8 @@
 莆田台,#genre#
 
-莆田一套,https://live1.ptbtv.com/pttv1/playlist.m3u8?_upt=fb374dda1795988865
-莆田二套,https://live1.ptbtv.com/pttv2/playlist.m3u8?_upt=6061aa5b1795988865
-仙游电视台,https://live1.ptbtv.com/xytv/playlist.m3u8?_upt=d5fc69a51795988865
+莆田一套,https://live1.ptbtv.com/pttv1/playlist.m3u8?_upt=5773a1d91796012220
+莆田二套,https://live1.ptbtv.com/pttv2/playlist.m3u8?_upt=2592e8531796012220
+仙游电视台,https://live1.ptbtv.com/xytv/playlist.m3u8?_upt=4abf347a1796012220
 
 💝 iptv福建移动频道,#genre#
 
